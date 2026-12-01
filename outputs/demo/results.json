@@ -1,0 +1,31 @@
+{
+  "data_provenance": "SYNTHETIC DEMONSTRATION",
+  "source_file": "synthetic_employees.csv",
+  "note": "Associations are not causal effects. Model is a portfolio demonstration, not an employment decision system.",
+  "kpis": {
+    "employees": 1470,
+    "leavers": 260,
+    "attrition_rate": 0.17687074829931973,
+    "low_income_threshold": 3000,
+    "low_income_overtime_employees": 101,
+    "low_income_overtime_attrition_rate": 0.4158415841584158
+  },
+  "model": {
+    "roc_auc": 0.7101802487941102,
+    "average_precision": 0.3677752483389971,
+    "recall": 0.7076923076923077,
+    "precision": 0.27058823529411763,
+    "accuracy": 0.6114130434782609,
+    "threshold": 0.5,
+    "seed": 42,
+    "train_rows": 1102,
+    "test_rows": 368,
+    "test_prevalence": 0.1766304347826087,
+    "confusion_matrix_tn_fp_fn_tp": [
+      179,
+      124,
+      19,
+      46
+    ]
+  }
+}
