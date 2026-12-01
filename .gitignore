@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.env
+outputs/ci/
+outputs/real/
+data/*.csv
+!data/README.md
