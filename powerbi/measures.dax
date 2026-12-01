@@ -1,0 +1,13 @@
+// Create these as individual measures in an Employees table.
+Employees = COUNTROWS(Employees)
+Leavers = SUM(Employees[AttritionFlag])
+Attrition Rate = DIVIDE([Leavers], [Employees])
+Retained = [Employees] - [Leavers]
+Average Income = AVERAGE(Employees[MonthlyIncome])
+Overtime Employees = CALCULATE([Employees], Employees[OverTime] = "Yes")
+Overtime Attrition = CALCULATE([Attrition Rate], Employees[OverTime] = "Yes")
+No Overtime Attrition = CALCULATE([Attrition Rate], Employees[OverTime] = "No")
+Overtime Rate Gap = [Overtime Attrition] - [No Overtime Attrition]
+Low Income Overtime Employees = CALCULATE([Employees], Employees[LowIncome] = TRUE(), Employees[OverTime] = "Yes")
+Low Income Overtime Attrition = CALCULATE([Attrition Rate], Employees[LowIncome] = TRUE(), Employees[OverTime] = "Yes")
+Average Tenure = AVERAGE(Employees[YearsAtCompany])
